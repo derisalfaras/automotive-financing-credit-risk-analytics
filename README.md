@@ -1,6 +1,5 @@
 # 🚗 Automotive Financing & Promo Performance Analytics Pipeline
 
-![Project Banner](assets/thumb_automotive_financing.jpg)
 
 ## 📌 Executive Summary
 An end-to-end **Business Data Analytics** case study evaluating **2,515 raw automotive financing applications** (Jan–Nov 2026) across **12 branches**, **24 dealers**, and **6 promotional schemes**. The project integrates **Excel Power Query** for data governance, **SQLite** for relational modeling and feature engineering, and **Excel + VBA** for a 3-page executive monitoring dashboard.
