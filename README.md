@@ -66,9 +66,3 @@ Loaded normalized CSV exports (`fact_loan_clean.csv`, `dim_promo_clean.csv`, `di
    * *Action:* Introduce **Desk-Verification** (waiving physical field surveys) for pre-screened bank referral customers with clean credit history (`SLIK Kol 1`) and `DP ≥ 25%`.
 
 ---
-
-## 📂 Repository Contents
-* [`data/clean/`](data/clean/) — Cleaned relational CSV tables ready for SQLite/SQL import.
-* [`sql/`](sql/) — Modular SQLite scripts for integrity auditing, promo evaluation, SLA analysis, and master view creation.
-* [`dashboard/`](dashboard/) — Macro-enabled Excel workbook (`.xlsm`) containing the 3-page interactive executive dashboard.
-* [`presentation/`](presentation/) — Full 7-slide executive case study deck (`PDF`).
